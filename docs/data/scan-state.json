@@ -1,7 +1,7 @@
 {
   "sources": {
     "sdCityPermits": {
-      "lastSuccess": "2026-12-05T18:01:38.188Z",
+      "lastSuccess": "2026-12-06T07:36:56.782Z",
       "lastCount": 721,
       "lastError": null,
       "notes": [
@@ -11,7 +11,7 @@
     },
     "rentcast": {},
     "manual": {
-      "lastSuccess": "2026-12-06T00:07:47.613Z",
+      "lastSuccess": "2026-12-06T07:36:56.782Z",
       "lastCount": 0,
       "lastError": null,
       "notes": [

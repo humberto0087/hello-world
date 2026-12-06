@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T00:07:47.613Z",
+ "generatedAt": "2026-12-06T07:36:56.782Z",
  "region": "San Diego County, CA",
  "categories": {
   "fix_flip": "Fix & Flip",
@@ -17,7 +17,7 @@
   "sdCityPermits": {
    "label": "City of San Diego DSD approvals (open data)",
    "enabled": true,
-   "lastSuccess": "2026-12-05T18:01:38.188Z",
+   "lastSuccess": "2026-12-06T07:36:56.782Z",
    "lastCount": 721,
    "lastError": null,
    "notes": [
@@ -32,7 +32,7 @@
   "manual": {
    "label": "Manually added deals (data/manual-deals.json)",
    "enabled": true,
-   "lastSuccess": "2026-12-06T00:07:47.613Z",
+   "lastSuccess": "2026-12-06T07:36:56.782Z",
    "lastCount": 0,
    "lastError": null,
    "notes": [
@@ -103,7 +103,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 83
@@ -208,7 +208,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 79
@@ -258,7 +258,7 @@
     }
    ],
    "firstSeen": "2026-12-03T02:21:04.095Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 79
@@ -307,7 +307,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 78
@@ -396,7 +396,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 78
@@ -445,7 +445,7 @@
     }
    ],
    "firstSeen": "2026-11-10T14:54:54.869Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 78
@@ -503,7 +503,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 77
@@ -640,7 +640,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 76
@@ -689,7 +689,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 76
@@ -738,7 +738,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 76
@@ -819,7 +819,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 74
@@ -933,7 +933,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 74
@@ -999,7 +999,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 74
@@ -1097,7 +1097,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 74
@@ -1146,7 +1146,7 @@
     }
    ],
    "firstSeen": "2026-12-04T22:31:19.755Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 73
@@ -1195,7 +1195,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 71
@@ -1268,7 +1268,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 70
@@ -1318,7 +1318,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 69
@@ -1367,7 +1367,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 69
@@ -1417,7 +1417,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 69
@@ -1466,7 +1466,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 69
@@ -1516,7 +1516,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 69
@@ -1565,7 +1565,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 68
@@ -1613,7 +1613,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 68
@@ -1773,7 +1773,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 68
@@ -1822,7 +1822,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 66
@@ -1902,7 +1902,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 66
@@ -1951,7 +1951,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 66
@@ -2040,7 +2040,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2105,7 +2105,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2178,7 +2178,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2228,7 +2228,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2301,7 +2301,7 @@
     }
    ],
    "firstSeen": "2026-11-06T16:47:18.879Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2374,7 +2374,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2432,7 +2432,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2505,7 +2505,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 65
@@ -2555,7 +2555,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 64
@@ -2781,7 +2781,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 64
@@ -2830,7 +2830,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 64
@@ -2887,7 +2887,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 63
@@ -2967,7 +2967,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 63
@@ -3025,7 +3025,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 62
@@ -3074,7 +3074,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 62
@@ -3131,7 +3131,7 @@
     }
    ],
    "firstSeen": "2026-11-14T01:27:26.957Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 62
@@ -3189,7 +3189,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 62
@@ -3247,7 +3247,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 62
@@ -3296,7 +3296,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3345,7 +3345,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3394,7 +3394,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3452,7 +3452,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3501,7 +3501,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3574,7 +3574,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3639,7 +3639,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3689,7 +3689,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3738,7 +3738,7 @@
     }
    ],
    "firstSeen": "2026-11-06T16:47:18.879Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3787,7 +3787,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 61
@@ -3836,7 +3836,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 60
@@ -3885,7 +3885,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 60
@@ -3934,7 +3934,7 @@
     }
    ],
    "firstSeen": "2026-11-14T01:27:26.957Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 60
@@ -3983,7 +3983,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 60
@@ -4032,7 +4032,7 @@
     }
    ],
    "firstSeen": "2026-11-30T13:43:22.695Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 60
@@ -4081,7 +4081,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 60
@@ -4131,7 +4131,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 59
@@ -4188,7 +4188,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 59
@@ -4252,7 +4252,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 59
@@ -4300,7 +4300,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4350,7 +4350,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4398,7 +4398,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4446,7 +4446,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4494,7 +4494,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4542,7 +4542,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4590,7 +4590,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4638,7 +4638,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4695,64 +4695,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 58
-  },
-  {
-   "id": "sdcity:p:PRJ-1125726",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "General-Standard-Building Construction:3752/Bancroft",
-   "address": "3752 Bancroft St, San Diego, CA 92104",
-   "city": "San Diego",
-   "zip": "92104",
-   "apn": "4464912200",
-   "lat": 32.746583,
-   "lng": -117.124242,
-   "categories": [
-    "new_construction",
-    "multifamily"
-   ],
-   "coastalExemption": false,
-   "units": 4,
-   "stories": 2,
-   "sqft": 1892,
-   "projectId": "PRJ-1125726",
-   "projectType": "Building Construction",
-   "approvalId": "PMT-3338868",
-   "valuation": 337459.91,
-   "price": null,
-   "approvalType": "Combination Building Permit ×2",
-   "status": "Issued",
-   "description": "Eaves on the west elevation of the existing SDU. — **Scope Change 02/20/2025**NORTH PARK; Combination Building Permit; New detached duplex ADU structure of two ADU units, w/2-bed and 1.5-bath for each unit with roof deck, also demolish existing trellised arbor and wood stairs and eaves on the west elevation of the existing SDU.  The existing garage is to be demolished, with no electrical or plumbing fixtures.  Historic Potential deemed not significant per PTS-706296 on 11/07/2024.",
-   "permitHolder": "Michael Sugich",
-   "issuedDate": "2026-11-06",
-   "createdDate": "2024-11-07",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1125726",
-   "approvalCount": 2,
-   "approvals": [
-    {
-     "id": "PMT-3338868",
-     "type": "Combination Building Permit",
-     "status": "Issued",
-     "issued": "2026-11-06",
-     "valuation": 5000,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3338868"
-    },
-    {
-     "id": "PMT-3321829",
-     "type": "Combination Building Permit",
-     "status": "Issued",
-     "issued": "2026-11-06",
-     "valuation": 332459.91,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3321829"
-    }
-   ],
-   "firstSeen": "2026-11-09T19:50:45.909Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4800,7 +4743,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4848,7 +4791,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4896,7 +4839,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4945,7 +4888,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -4993,7 +4936,7 @@
     }
    ],
    "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -5041,7 +4984,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -5090,7 +5033,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -5138,7 +5081,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -5186,7 +5129,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 58
@@ -5235,7 +5178,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5285,7 +5228,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5335,7 +5278,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5385,7 +5328,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5442,7 +5385,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5500,7 +5443,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5557,7 +5500,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5614,7 +5557,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5671,7 +5614,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5728,7 +5671,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5786,7 +5729,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 57
@@ -5851,7 +5794,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 56
@@ -5900,7 +5843,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 56
@@ -5949,7 +5892,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 56
@@ -5998,7 +5941,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 56
@@ -6047,7 +5990,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6096,7 +6039,7 @@
     }
    ],
    "firstSeen": "2026-12-04T22:31:19.755Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6152,7 +6095,7 @@
     }
    ],
    "firstSeen": "2026-12-03T02:21:04.095Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6201,7 +6144,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6250,7 +6193,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6299,7 +6242,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6348,7 +6291,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 55
@@ -6397,7 +6340,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6446,7 +6389,7 @@
     }
    ],
    "firstSeen": "2026-11-10T14:54:54.869Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6503,7 +6446,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6552,7 +6495,7 @@
     }
    ],
    "firstSeen": "2026-12-04T22:31:19.755Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6601,7 +6544,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6650,7 +6593,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6707,7 +6650,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6764,7 +6707,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6813,7 +6756,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 54
@@ -6862,7 +6805,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -6919,7 +6862,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -6976,7 +6919,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7033,7 +6976,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7081,7 +7024,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7131,7 +7074,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7180,7 +7123,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7245,7 +7188,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7295,7 +7238,64 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 53
+  },
+  {
+   "id": "sdcity:p:PRJ-1125726",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "General-Standard-Building Construction:3752/Bancroft",
+   "address": "3752 Bancroft St, San Diego, CA 92104",
+   "city": "San Diego",
+   "zip": "92104",
+   "apn": "4464912200",
+   "lat": 32.746583,
+   "lng": -117.124242,
+   "categories": [
+    "new_construction",
+    "multifamily"
+   ],
+   "coastalExemption": false,
+   "units": 4,
+   "stories": 2,
+   "sqft": 1892,
+   "projectId": "PRJ-1125726",
+   "projectType": "Building Construction",
+   "approvalId": "PMT-3338868",
+   "valuation": 337459.91,
+   "price": null,
+   "approvalType": "Combination Building Permit ×2",
+   "status": "Issued",
+   "description": "Eaves on the west elevation of the existing SDU. — **Scope Change 02/20/2025**NORTH PARK; Combination Building Permit; New detached duplex ADU structure of two ADU units, w/2-bed and 1.5-bath for each unit with roof deck, also demolish existing trellised arbor and wood stairs and eaves on the west elevation of the existing SDU.  The existing garage is to be demolished, with no electrical or plumbing fixtures.  Historic Potential deemed not significant per PTS-706296 on 11/07/2024.",
+   "permitHolder": "Michael Sugich",
+   "issuedDate": "2026-11-06",
+   "createdDate": "2024-11-07",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1125726",
+   "approvalCount": 2,
+   "approvals": [
+    {
+     "id": "PMT-3338868",
+     "type": "Combination Building Permit",
+     "status": "Issued",
+     "issued": "2026-11-06",
+     "valuation": 5000,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3338868"
+    },
+    {
+     "id": "PMT-3321829",
+     "type": "Combination Building Permit",
+     "status": "Issued",
+     "issued": "2026-11-06",
+     "valuation": 332459.91,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3321829"
+    }
+   ],
+   "firstSeen": "2026-11-09T19:50:45.909Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7344,7 +7344,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7401,7 +7401,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7451,7 +7451,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7508,7 +7508,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7557,7 +7557,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7606,7 +7606,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7655,7 +7655,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7705,7 +7705,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7762,7 +7762,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7810,7 +7810,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7860,7 +7860,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7910,7 +7910,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -7967,7 +7967,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 53
@@ -8017,7 +8017,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 52
@@ -8066,7 +8066,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 52
@@ -8123,7 +8123,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 52
@@ -8171,56 +8171,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 52
-  },
-  {
-   "id": "sdcity:p:PRJ-1149521",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "General-Standard-Building Construction:4339/41st",
-   "address": "4339 41st St, San Diego, CA 92105",
-   "city": "San Diego",
-   "zip": "92105",
-   "apn": "4547333500",
-   "lat": 32.755995,
-   "lng": -117.106924,
-   "categories": [
-    "new_construction",
-    "multifamily"
-   ],
-   "coastalExemption": false,
-   "units": 3,
-   "stories": null,
-   "sqft": null,
-   "projectId": "PRJ-1149521",
-   "projectType": "Building Construction",
-   "approvalId": "PMT-3453934",
-   "valuation": null,
-   "price": null,
-   "approvalType": "Combination Building Permit",
-   "status": "Opened",
-   "description": "*******SCOPE CHANGE 11/06/2026*****  For proposed remodel to the existing SDU exterior wall. — *******SCOPE CHANGE 11/06/2026***** MID-CITY:KENSINGTON-TALMADGE, Building, electrical, Mechanical, Plumbing permit for proposed (2) new detached triplex 3-story building AND garage conversion to a new ADU attached to an existing triplex. work to include total of (7) new ADUs. associated with MEP work.  Work to include a remodel to the existing SDU exterior wall.  CUPD-CT-2-4",
-   "permitHolder": null,
-   "issuedDate": null,
-   "createdDate": "2026-11-06",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1149521",
-   "approvalCount": 1,
-   "approvals": [
-    {
-     "id": "PMT-3453934",
-     "type": "Combination Building Permit",
-     "status": "Opened",
-     "issued": null,
-     "valuation": null,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3453934"
-    }
-   ],
-   "firstSeen": "2026-11-09T19:50:45.909Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 52
@@ -8277,7 +8228,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 52
@@ -8334,7 +8285,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 52
@@ -8383,7 +8334,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 51
@@ -8432,7 +8383,7 @@
     }
    ],
    "firstSeen": "2026-12-03T02:21:04.095Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 51
@@ -8481,7 +8432,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 51
@@ -8530,7 +8481,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 51
@@ -8579,7 +8530,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 51
@@ -8628,7 +8579,7 @@
     }
    ],
    "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -8677,7 +8628,7 @@
     }
    ],
    "firstSeen": "2026-11-09T19:50:45.909Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -8726,7 +8677,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -8775,7 +8726,7 @@
     }
    ],
    "firstSeen": "2026-11-14T01:27:26.957Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -8824,7 +8775,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -8873,55 +8824,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 50
-  },
-  {
-   "id": "sdcity:p:PRJ-1169913",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "General-Express-Building Construction:16550/West Bernardo",
-   "address": "16550 West Bernardo Dr, San Diego, CA",
-   "city": "San Diego",
-   "zip": null,
-   "apn": "6780422200",
-   "lat": 33.018805,
-   "lng": -117.086204,
-   "categories": [
-    "new_construction"
-   ],
-   "coastalExemption": false,
-   "units": null,
-   "stories": null,
-   "sqft": null,
-   "projectId": "PRJ-1169913",
-   "projectType": "Building Construction",
-   "approvalId": "PMT-3453964",
-   "valuation": 3406368,
-   "price": null,
-   "approvalType": "Building Permit",
-   "status": "Opened",
-   "description": "For proposed interior T.I. for existing occupied office building (Northrop Grumman Bldg. 8A, Core IV). Work to include new non-load bearing partitions, ceilings, mechanical duct work (with new AC units), lighting, electrical & finishes. — RANCHO BERNARDO: Building, Mechanical, Electrical and Plumbing permits for proposed interior T.I. for existing occupied office building (Northrop Grumman Bldg. 8A, Core IV). Work to include new non-load bearing partitions, ceilings, mechanical duct work (with new AC units), lighting, electrical & finishes. No site improvements or additional SF. No hazardous materials will be stored and/or used within this building which exceed the quantities listed in CBC tables 307.1(1) and 307.1(2). IP-2-1. (SV, SH, VHFSZ, BM).",
-   "permitHolder": null,
-   "issuedDate": null,
-   "createdDate": "2026-11-06",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1169913",
-   "approvalCount": 1,
-   "approvals": [
-    {
-     "id": "PMT-3453964",
-     "type": "Building Permit",
-     "status": "Opened",
-     "issued": null,
-     "valuation": 3406368,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3453964"
-    }
-   ],
-   "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -8970,7 +8873,7 @@
     }
    ],
    "firstSeen": "2026-11-14T01:27:26.957Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9090,7 +8993,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9139,7 +9042,7 @@
     }
    ],
    "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9188,7 +9091,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9237,7 +9140,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9286,7 +9189,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9334,7 +9237,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 50
@@ -9383,7 +9286,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9432,7 +9335,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9481,7 +9384,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9537,7 +9440,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9594,7 +9497,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9643,7 +9546,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9692,7 +9595,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9741,7 +9644,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9798,7 +9701,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9847,7 +9750,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9896,7 +9799,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9946,7 +9849,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -9995,7 +9898,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10051,7 +9954,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10100,7 +10003,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10157,7 +10060,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10206,7 +10109,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10263,7 +10166,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10312,7 +10215,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10361,7 +10264,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10410,7 +10313,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10459,7 +10362,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10508,7 +10411,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10557,7 +10460,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10606,7 +10509,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10655,7 +10558,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10712,7 +10615,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10761,7 +10664,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10810,7 +10713,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10859,7 +10762,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10908,7 +10811,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -10958,7 +10861,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -11007,7 +10910,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -11057,7 +10960,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -11106,7 +11009,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -11155,7 +11058,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -11204,7 +11107,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 49
@@ -11252,7 +11155,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11302,7 +11205,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11359,7 +11262,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11407,7 +11310,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11464,7 +11367,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11512,7 +11415,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11560,7 +11463,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11608,7 +11511,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11656,7 +11559,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11706,7 +11609,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11842,7 +11745,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 48
@@ -11890,7 +11793,56 @@
     }
    ],
    "firstSeen": "2026-12-04T22:31:19.755Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 47
+  },
+  {
+   "id": "sdcity:p:PRJ-1149521",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "General-Standard-Building Construction:4339/41st",
+   "address": "4339 41st St, San Diego, CA 92105",
+   "city": "San Diego",
+   "zip": "92105",
+   "apn": "4547333500",
+   "lat": 32.755995,
+   "lng": -117.106924,
+   "categories": [
+    "new_construction",
+    "multifamily"
+   ],
+   "coastalExemption": false,
+   "units": 3,
+   "stories": null,
+   "sqft": null,
+   "projectId": "PRJ-1149521",
+   "projectType": "Building Construction",
+   "approvalId": "PMT-3453934",
+   "valuation": null,
+   "price": null,
+   "approvalType": "Combination Building Permit",
+   "status": "Opened",
+   "description": "*******SCOPE CHANGE 11/06/2026*****  For proposed remodel to the existing SDU exterior wall. — *******SCOPE CHANGE 11/06/2026***** MID-CITY:KENSINGTON-TALMADGE, Building, electrical, Mechanical, Plumbing permit for proposed (2) new detached triplex 3-story building AND garage conversion to a new ADU attached to an existing triplex. work to include total of (7) new ADUs. associated with MEP work.  Work to include a remodel to the existing SDU exterior wall.  CUPD-CT-2-4",
+   "permitHolder": null,
+   "issuedDate": null,
+   "createdDate": "2026-11-06",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1149521",
+   "approvalCount": 1,
+   "approvals": [
+    {
+     "id": "PMT-3453934",
+     "type": "Combination Building Permit",
+     "status": "Opened",
+     "issued": null,
+     "valuation": null,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3453934"
+    }
+   ],
+   "firstSeen": "2026-11-09T19:50:45.909Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
@@ -11946,7 +11898,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
@@ -11994,7 +11946,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
@@ -12042,7 +11994,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
@@ -12098,7 +12050,7 @@
     }
    ],
    "firstSeen": "2026-12-03T02:21:04.095Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
@@ -12146,55 +12098,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 47
-  },
-  {
-   "id": "sdcity:p:PRJ-1165140",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "General-Standard-Building Construction:7784/Cedar Lake",
-   "address": "7786 Cedar Lake Av, San Diego, CA",
-   "city": "San Diego",
-   "zip": null,
-   "apn": "6753300600",
-   "lat": 32.79305874,
-   "lng": -117.03129988,
-   "categories": [
-    "new_construction"
-   ],
-   "coastalExemption": false,
-   "units": null,
-   "stories": null,
-   "sqft": null,
-   "projectId": "PRJ-1165140",
-   "projectType": "Building Construction",
-   "approvalId": "PMT-3433495",
-   "valuation": 163019.28,
-   "price": null,
-   "approvalType": "Combination Building Permit",
-   "status": "Issued",
-   "description": "For the proposed construction of a new detached ADU on an existing SFR lot. Work to include (3) bedroom, (2) bathroom kitchen, living room, bath and balcony. — NAVAJO: Combination building permit for the proposed construction of a new detached ADU on an existing SFR lot. Work to include (3) bedroom, (2) bathroom kitchen, living room, bath and balcony.",
-   "permitHolder": "Roseline Laineus",
-   "issuedDate": "2026-11-29",
-   "createdDate": "2026-08-12",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1165140",
-   "approvalCount": 1,
-   "approvals": [
-    {
-     "id": "PMT-3433495",
-     "type": "Combination Building Permit",
-     "status": "Issued",
-     "issued": "2026-11-29",
-     "valuation": 163019.28,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3433495"
-    }
-   ],
-   "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
@@ -12243,74 +12147,10 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 47
-  },
-  {
-   "id": "sdcity:p:PRJ-1155785",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "Express- Master Plan SDU:null/null",
-   "address": "4902 Radiance Pl, San Diego, CA 92154",
-   "city": "San Diego",
-   "zip": "92154",
-   "apn": "6240710200",
-   "lat": 32.588875219,
-   "lng": -117.033958237,
-   "categories": [
-    "new_construction"
-   ],
-   "coastalExemption": false,
-   "units": null,
-   "stories": 3,
-   "sqft": null,
-   "projectId": "PRJ-1155785",
-   "projectType": "Building Construction - Master Plan SDU",
-   "approvalId": "PMT-3417800",
-   "valuation": 1325310.5,
-   "price": null,
-   "approvalType": "Combination Building Permit ×3",
-   "status": "Inspection Followup",
-   "description": "Combination permit for new three-story single dwelling unit. Work includes fire sprinkler system and photovoltaic system. No options selected. BC CODE: 1010 — OTAY MESA. One-Step Master Plan Establishment of 9 building plan types with options, totaling 49 single dwelling units to be issued in phases. Combination permits for 49 SDUs, including 3 models (buildings 85-87). Work to include fire sprinklers and photovoltaic systems. RM-2-4, SV, Special Flood Hazard Area, VHFSZ.",
-   "permitHolder": "TriPointe Homes IE-SD",
-   "issuedDate": "2026-11-06",
-   "createdDate": "2026-05-20",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1155785",
-   "approvalCount": 3,
-   "approvals": [
-    {
-     "id": "PMT-3417800",
-     "type": "Combination Building Permit",
-     "status": "Inspection Followup",
-     "issued": "2026-11-03",
-     "valuation": 470748.19,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3417800"
-    },
-    {
-     "id": "PMT-3417808",
-     "type": "Combination Building Permit",
-     "status": "Inspection Followup",
-     "issued": "2026-11-06",
-     "valuation": 422560.21,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3417808"
-    },
-    {
-     "id": "PMT-3417807",
-     "type": "Combination Building Permit",
-     "status": "Inspection Followup",
-     "issued": "2026-11-03",
-     "valuation": 432002.1,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3417807"
-    }
-   ],
-   "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 46
   },
   {
    "id": "sdcity:p:PRJ-1134746",
@@ -12387,7 +12227,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12436,7 +12276,7 @@
     }
    ],
    "firstSeen": "2026-11-21T02:17:31.770Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12500,7 +12340,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12548,7 +12388,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12597,7 +12437,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12645,7 +12485,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12694,7 +12534,7 @@
     }
    ],
    "firstSeen": "2026-11-21T02:17:31.770Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12743,7 +12583,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12792,7 +12632,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12841,7 +12681,7 @@
     }
    ],
    "firstSeen": "2026-11-14T01:27:26.957Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12897,7 +12737,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -12945,7 +12785,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 46
@@ -13002,7 +12842,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13051,7 +12891,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13100,7 +12940,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13149,7 +12989,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13198,7 +13038,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13247,7 +13087,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13367,7 +13207,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13416,7 +13256,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13465,7 +13305,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13514,7 +13354,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13563,7 +13403,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13612,7 +13452,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13669,7 +13509,7 @@
     }
    ],
    "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13718,7 +13558,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13766,7 +13606,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13815,7 +13655,7 @@
     }
    ],
    "firstSeen": "2026-11-24T23:54:06.539Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13864,7 +13704,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13921,7 +13761,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -13970,7 +13810,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14018,7 +13858,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14075,7 +13915,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14124,7 +13964,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14173,7 +14013,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14222,7 +14062,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14271,7 +14111,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14320,7 +14160,55 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 45
+  },
+  {
+   "id": "sdcity:p:PRJ-1169913",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "General-Express-Building Construction:16550/West Bernardo",
+   "address": "16550 West Bernardo Dr, San Diego, CA",
+   "city": "San Diego",
+   "zip": null,
+   "apn": "6780422200",
+   "lat": 33.018805,
+   "lng": -117.086204,
+   "categories": [
+    "new_construction"
+   ],
+   "coastalExemption": false,
+   "units": null,
+   "stories": null,
+   "sqft": null,
+   "projectId": "PRJ-1169913",
+   "projectType": "Building Construction",
+   "approvalId": "PMT-3453964",
+   "valuation": 3406368,
+   "price": null,
+   "approvalType": "Building Permit",
+   "status": "Opened",
+   "description": "For proposed interior T.I. for existing occupied office building (Northrop Grumman Bldg. 8A, Core IV). Work to include new non-load bearing partitions, ceilings, mechanical duct work (with new AC units), lighting, electrical & finishes. — RANCHO BERNARDO: Building, Mechanical, Electrical and Plumbing permits for proposed interior T.I. for existing occupied office building (Northrop Grumman Bldg. 8A, Core IV). Work to include new non-load bearing partitions, ceilings, mechanical duct work (with new AC units), lighting, electrical & finishes. No site improvements or additional SF. No hazardous materials will be stored and/or used within this building which exceed the quantities listed in CBC tables 307.1(1) and 307.1(2). IP-2-1. (SV, SH, VHFSZ, BM).",
+   "permitHolder": null,
+   "issuedDate": null,
+   "createdDate": "2026-11-06",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1169913",
+   "approvalCount": 1,
+   "approvals": [
+    {
+     "id": "PMT-3453964",
+     "type": "Building Permit",
+     "status": "Opened",
+     "issued": null,
+     "valuation": 3406368,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3453964"
+    }
+   ],
+   "firstSeen": "2026-11-24T02:14:16.747Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14369,7 +14257,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14418,7 +14306,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14467,7 +14355,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14516,7 +14404,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14565,7 +14453,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14622,7 +14510,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14671,7 +14559,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14720,7 +14608,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14769,7 +14657,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14818,7 +14706,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14867,7 +14755,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14916,7 +14804,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -14965,7 +14853,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15014,7 +14902,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15063,7 +14951,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15112,7 +15000,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15161,7 +15049,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15210,7 +15098,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15258,7 +15146,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15307,7 +15195,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15356,7 +15244,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15405,7 +15293,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15454,7 +15342,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15502,7 +15390,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15551,7 +15439,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15600,7 +15488,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15649,7 +15537,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15698,7 +15586,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15747,7 +15635,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15796,7 +15684,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15845,7 +15733,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15894,7 +15782,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 45
@@ -15943,7 +15831,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -15992,7 +15880,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16049,7 +15937,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16106,7 +15994,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16155,7 +16043,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16212,7 +16100,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16269,7 +16157,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16318,7 +16206,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16375,7 +16263,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16432,7 +16320,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16481,7 +16369,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16530,7 +16418,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16587,7 +16475,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16636,7 +16524,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16686,7 +16574,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16735,7 +16623,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16784,7 +16672,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16841,7 +16729,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16890,7 +16778,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16939,7 +16827,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 44
@@ -16987,7 +16875,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 43
@@ -17035,7 +16923,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 43
@@ -17083,7 +16971,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 43
@@ -17131,7 +17019,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 43
@@ -17179,7 +17067,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 43
@@ -17227,55 +17115,7 @@
     }
    ],
    "firstSeen": "2026-12-04T22:31:19.755Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 43
-  },
-  {
-   "id": "sdcity:p:PRJ-1167142",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "General-Standard-Building Construction:6504/Brynwood",
-   "address": "6506 Brynwood Wy, San Diego, CA",
-   "city": "San Diego",
-   "zip": null,
-   "apn": "6730600800",
-   "lat": 32.793398345,
-   "lng": -117.05908057,
-   "categories": [
-    "new_construction"
-   ],
-   "coastalExemption": false,
-   "units": null,
-   "stories": null,
-   "sqft": null,
-   "projectId": "PRJ-1167142",
-   "projectType": "Building Construction",
-   "approvalId": "PMT-3443634",
-   "valuation": 136602.6,
-   "price": null,
-   "approvalType": "Combination Building Permit",
-   "status": "Issued",
-   "description": "New second-floor ADU w/deck addition to an existing SDU. BC Code 4333 — NAVAJO:  Combination Building Permit for a New second-floor ADU w/deck addition to an existing SDU.   RS-1-7; VHFSZ",
-   "permitHolder": "BONDURANT CONSTRUCTION",
-   "issuedDate": "2026-11-29",
-   "createdDate": "2026-09-17",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1167142",
-   "approvalCount": 1,
-   "approvals": [
-    {
-     "id": "PMT-3443634",
-     "type": "Combination Building Permit",
-     "status": "Issued",
-     "issued": "2026-11-29",
-     "valuation": 136602.6,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3443634"
-    }
-   ],
-   "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 43
@@ -17331,7 +17171,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17379,7 +17219,7 @@
     }
    ],
    "firstSeen": "2026-11-10T14:54:54.869Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17428,7 +17268,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17476,7 +17316,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17524,7 +17364,7 @@
     }
    ],
    "firstSeen": "2026-11-26T16:55:41.763Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17572,7 +17412,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17620,7 +17460,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17669,7 +17509,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17717,7 +17557,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17765,7 +17605,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17813,7 +17653,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17861,7 +17701,7 @@
     }
    ],
    "firstSeen": "2026-12-04T22:31:19.755Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17909,7 +17749,7 @@
     }
    ],
    "firstSeen": "2026-11-10T14:54:54.869Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -17957,7 +17797,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18005,7 +17845,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18053,7 +17893,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18101,7 +17941,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18149,7 +17989,55 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 42
+  },
+  {
+   "id": "sdcity:p:PRJ-1165140",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "General-Standard-Building Construction:7784/Cedar Lake",
+   "address": "7786 Cedar Lake Av, San Diego, CA",
+   "city": "San Diego",
+   "zip": null,
+   "apn": "6753300600",
+   "lat": 32.79305874,
+   "lng": -117.03129988,
+   "categories": [
+    "new_construction"
+   ],
+   "coastalExemption": false,
+   "units": null,
+   "stories": null,
+   "sqft": null,
+   "projectId": "PRJ-1165140",
+   "projectType": "Building Construction",
+   "approvalId": "PMT-3433495",
+   "valuation": 163019.28,
+   "price": null,
+   "approvalType": "Combination Building Permit",
+   "status": "Issued",
+   "description": "For the proposed construction of a new detached ADU on an existing SFR lot. Work to include (3) bedroom, (2) bathroom kitchen, living room, bath and balcony. — NAVAJO: Combination building permit for the proposed construction of a new detached ADU on an existing SFR lot. Work to include (3) bedroom, (2) bathroom kitchen, living room, bath and balcony.",
+   "permitHolder": "Roseline Laineus",
+   "issuedDate": "2026-11-29",
+   "createdDate": "2026-08-12",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1165140",
+   "approvalCount": 1,
+   "approvals": [
+    {
+     "id": "PMT-3433495",
+     "type": "Combination Building Permit",
+     "status": "Issued",
+     "issued": "2026-11-29",
+     "valuation": 163019.28,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3433495"
+    }
+   ],
+   "firstSeen": "2026-11-05T08:16:05.342Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18197,7 +18085,7 @@
     }
    ],
    "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18253,7 +18141,7 @@
     }
    ],
    "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 42
@@ -18302,7 +18190,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18351,7 +18239,71 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 41
+  },
+  {
+   "id": "sdcity:p:PRJ-1155785",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "Express- Master Plan SDU:null/null",
+   "address": "4902 Radiance Pl, San Diego, CA 92154",
+   "city": "San Diego",
+   "zip": "92154",
+   "apn": "6240710200",
+   "lat": 32.588875219,
+   "lng": -117.033958237,
+   "categories": [
+    "new_construction"
+   ],
+   "coastalExemption": false,
+   "units": null,
+   "stories": 3,
+   "sqft": null,
+   "projectId": "PRJ-1155785",
+   "projectType": "Building Construction - Master Plan SDU",
+   "approvalId": "PMT-3417800",
+   "valuation": 1325310.5,
+   "price": null,
+   "approvalType": "Combination Building Permit ×3",
+   "status": "Inspection Followup",
+   "description": "Combination permit for new three-story single dwelling unit. Work includes fire sprinkler system and photovoltaic system. No options selected. BC CODE: 1010 — OTAY MESA. One-Step Master Plan Establishment of 9 building plan types with options, totaling 49 single dwelling units to be issued in phases. Combination permits for 49 SDUs, including 3 models (buildings 85-87). Work to include fire sprinklers and photovoltaic systems. RM-2-4, SV, Special Flood Hazard Area, VHFSZ.",
+   "permitHolder": "TriPointe Homes IE-SD",
+   "issuedDate": "2026-11-06",
+   "createdDate": "2026-05-20",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1155785",
+   "approvalCount": 3,
+   "approvals": [
+    {
+     "id": "PMT-3417800",
+     "type": "Combination Building Permit",
+     "status": "Inspection Followup",
+     "issued": "2026-11-03",
+     "valuation": 470748.19,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3417800"
+    },
+    {
+     "id": "PMT-3417808",
+     "type": "Combination Building Permit",
+     "status": "Inspection Followup",
+     "issued": "2026-11-06",
+     "valuation": 422560.21,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3417808"
+    },
+    {
+     "id": "PMT-3417807",
+     "type": "Combination Building Permit",
+     "status": "Inspection Followup",
+     "issued": "2026-11-03",
+     "valuation": 432002.1,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3417807"
+    }
+   ],
+   "firstSeen": "2026-11-05T08:16:05.342Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18400,7 +18352,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18449,7 +18401,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18498,7 +18450,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18547,7 +18499,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18596,7 +18548,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18668,7 +18620,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18717,7 +18669,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18765,7 +18717,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18845,7 +18797,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18901,7 +18853,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18950,7 +18902,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -18999,7 +18951,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19047,7 +18999,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19096,7 +19048,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19145,7 +19097,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19194,7 +19146,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19242,7 +19194,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19291,7 +19243,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19340,7 +19292,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19389,7 +19341,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19438,7 +19390,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19487,7 +19439,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19543,7 +19495,7 @@
     }
    ],
    "firstSeen": "2026-11-14T01:27:26.957Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19599,7 +19551,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19648,7 +19600,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19696,7 +19648,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19745,7 +19697,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19794,7 +19746,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19842,7 +19794,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19891,7 +19843,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19939,7 +19891,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -19988,7 +19940,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20044,7 +19996,7 @@
     }
    ],
    "firstSeen": "2026-11-06T16:47:18.879Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20108,7 +20060,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20164,7 +20116,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20213,7 +20165,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20269,7 +20221,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20318,7 +20270,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20366,7 +20318,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20415,7 +20367,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20464,7 +20416,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20528,7 +20480,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20576,7 +20528,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20625,7 +20577,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20673,7 +20625,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20721,7 +20673,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20770,7 +20722,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20819,7 +20771,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20868,7 +20820,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20917,7 +20869,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -20965,7 +20917,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -21014,7 +20966,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -21070,7 +21022,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -21118,7 +21070,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -21167,7 +21119,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 41
@@ -21216,7 +21168,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21265,7 +21217,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21314,7 +21266,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21363,7 +21315,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21412,7 +21364,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21461,7 +21413,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21557,7 +21509,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21606,7 +21558,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21655,7 +21607,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21704,7 +21656,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21753,7 +21705,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21802,7 +21754,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21851,7 +21803,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21900,7 +21852,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21949,7 +21901,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -21998,7 +21950,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22047,7 +21999,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22104,7 +22056,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22153,7 +22105,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22202,7 +22154,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22251,7 +22203,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22300,7 +22252,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22348,7 +22300,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22404,7 +22356,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22453,7 +22405,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22502,7 +22454,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22551,7 +22503,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22600,7 +22552,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22648,7 +22600,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 40
@@ -22696,7 +22648,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -22744,7 +22696,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -22792,7 +22744,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -22840,7 +22792,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -22888,7 +22840,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -22936,7 +22888,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -22984,7 +22936,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -23032,7 +22984,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -23080,7 +23032,7 @@
     }
    ],
    "firstSeen": "2026-12-02T02:35:15.545Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -23128,7 +23080,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -23176,7 +23128,55 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 38
+  },
+  {
+   "id": "sdcity:p:PRJ-1167142",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "General-Standard-Building Construction:6504/Brynwood",
+   "address": "6506 Brynwood Wy, San Diego, CA",
+   "city": "San Diego",
+   "zip": null,
+   "apn": "6730600800",
+   "lat": 32.793398345,
+   "lng": -117.05908057,
+   "categories": [
+    "new_construction"
+   ],
+   "coastalExemption": false,
+   "units": null,
+   "stories": null,
+   "sqft": null,
+   "projectId": "PRJ-1167142",
+   "projectType": "Building Construction",
+   "approvalId": "PMT-3443634",
+   "valuation": 136602.6,
+   "price": null,
+   "approvalType": "Combination Building Permit",
+   "status": "Issued",
+   "description": "New second-floor ADU w/deck addition to an existing SDU. BC Code 4333 — NAVAJO:  Combination Building Permit for a New second-floor ADU w/deck addition to an existing SDU.   RS-1-7; VHFSZ",
+   "permitHolder": "BONDURANT CONSTRUCTION",
+   "issuedDate": "2026-11-29",
+   "createdDate": "2026-09-17",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1167142",
+   "approvalCount": 1,
+   "approvals": [
+    {
+     "id": "PMT-3443634",
+     "type": "Combination Building Permit",
+     "status": "Issued",
+     "issued": "2026-11-29",
+     "valuation": 136602.6,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3443634"
+    }
+   ],
+   "firstSeen": "2026-11-12T00:45:43.828Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -23224,55 +23224,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
-   "active": true,
-   "isNew": false,
-   "score": 38
-  },
-  {
-   "id": "sdcity:p:PRJ-1169919",
-   "source": "sdCityPermits",
-   "sourceLabel": "City of SD permit",
-   "kind": "project",
-   "title": "Building Construction:4456/Bertha",
-   "address": "4454 Bertha Ct, San Diego, CA 92117",
-   "city": "San Diego",
-   "zip": "92117",
-   "apn": "3605111000",
-   "lat": 32.824661,
-   "lng": -117.201893,
-   "categories": [
-    "new_construction"
-   ],
-   "coastalExemption": false,
-   "units": null,
-   "stories": 1,
-   "sqft": null,
-   "projectId": "PRJ-1169919",
-   "projectType": "Building Construction",
-   "approvalId": "PMT-3454006",
-   "valuation": 82835,
-   "price": null,
-   "approvalType": "Combination Building Permit",
-   "status": "Opened",
-   "description": "For proposed construction of a new detached ADU from existing SFR with garage in the lot. RS-1-7.(SV, VHFSZ, BM). — CLAIREMONT MESA: Combination building permit for proposed construction of a new detached ADU from existing SFR with garage in the lot. RS-1-7.(SV, VHFSZ, BM).",
-   "permitHolder": null,
-   "issuedDate": null,
-   "createdDate": "2026-11-06",
-   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1169919",
-   "approvalCount": 1,
-   "approvals": [
-    {
-     "id": "PMT-3454006",
-     "type": "Combination Building Permit",
-     "status": "Opened",
-     "issued": null,
-     "valuation": 82835,
-     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3454006"
-    }
-   ],
-   "firstSeen": "2026-11-19T20:39:11.650Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 38
@@ -23320,7 +23272,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23368,7 +23320,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23416,7 +23368,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23464,7 +23416,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23512,7 +23464,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23560,7 +23512,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23608,7 +23560,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23656,7 +23608,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23704,7 +23656,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23752,7 +23704,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23800,7 +23752,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23848,7 +23800,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23896,7 +23848,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23944,7 +23896,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -23992,7 +23944,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24040,7 +23992,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24088,7 +24040,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24136,7 +24088,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24184,7 +24136,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24248,7 +24200,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24296,7 +24248,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24352,7 +24304,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24400,7 +24352,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24448,7 +24400,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24496,7 +24448,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24544,7 +24496,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24592,7 +24544,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24648,7 +24600,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24696,7 +24648,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24744,7 +24696,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24792,7 +24744,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24840,7 +24792,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24888,7 +24840,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24936,7 +24888,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -24984,7 +24936,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25032,7 +24984,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25080,7 +25032,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25128,7 +25080,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25176,7 +25128,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25224,7 +25176,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25272,7 +25224,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25320,7 +25272,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25368,7 +25320,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25416,7 +25368,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25464,7 +25416,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25512,7 +25464,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25560,7 +25512,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25608,7 +25560,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25656,7 +25608,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25704,7 +25656,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25752,7 +25704,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25800,7 +25752,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25848,7 +25800,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25896,7 +25848,7 @@
     }
    ],
    "firstSeen": "2026-11-16T19:37:58.635Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25944,7 +25896,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -25992,7 +25944,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26040,7 +25992,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26088,7 +26040,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26144,7 +26096,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26200,7 +26152,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26248,7 +26200,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26304,7 +26256,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26352,7 +26304,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26400,7 +26352,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26448,7 +26400,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26496,7 +26448,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26552,7 +26504,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26600,7 +26552,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26648,7 +26600,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26696,7 +26648,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26744,7 +26696,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26800,7 +26752,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26848,7 +26800,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26896,7 +26848,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -26952,7 +26904,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27000,7 +26952,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27048,7 +27000,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27104,7 +27056,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27152,7 +27104,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27200,7 +27152,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27248,7 +27200,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27304,7 +27256,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27352,7 +27304,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27400,7 +27352,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27456,7 +27408,7 @@
     }
    ],
    "firstSeen": "2026-11-25T19:18:20.349Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27528,7 +27480,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27576,7 +27528,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27624,7 +27576,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27672,7 +27624,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27720,7 +27672,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 37
@@ -27769,7 +27721,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -27818,7 +27770,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -27867,7 +27819,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -27915,7 +27867,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -27964,7 +27916,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28013,7 +27965,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28062,7 +28014,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28118,7 +28070,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28167,7 +28119,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28215,7 +28167,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28264,7 +28216,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28313,7 +28265,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28361,7 +28313,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28417,7 +28369,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28466,7 +28418,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28522,7 +28474,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28571,7 +28523,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28620,7 +28572,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28669,7 +28621,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28718,7 +28670,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28767,7 +28719,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 36
@@ -28815,7 +28767,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -28863,7 +28815,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -28911,7 +28863,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -28959,7 +28911,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29007,7 +28959,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29055,7 +29007,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29103,7 +29055,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29151,7 +29103,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29199,7 +29151,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29247,7 +29199,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29295,7 +29247,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29343,7 +29295,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29391,7 +29343,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29439,7 +29391,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29487,7 +29439,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29535,7 +29487,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29583,7 +29535,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29631,7 +29583,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29679,7 +29631,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29727,7 +29679,7 @@
     }
    ],
    "firstSeen": "2026-12-04T04:19:33.621Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29775,7 +29727,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29823,7 +29775,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29871,7 +29823,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29919,7 +29871,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -29967,7 +29919,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30015,7 +29967,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30063,7 +30015,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30111,7 +30063,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30159,7 +30111,7 @@
     }
    ],
    "firstSeen": "2026-11-21T02:17:31.770Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30207,7 +30159,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30255,7 +30207,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30303,7 +30255,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30351,7 +30303,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30399,7 +30351,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30447,7 +30399,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30495,7 +30447,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30543,7 +30495,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30591,7 +30543,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30639,7 +30591,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30687,7 +30639,7 @@
     }
    ],
    "firstSeen": "2026-11-24T02:14:16.747Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30735,7 +30687,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30783,7 +30735,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30831,7 +30783,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30879,7 +30831,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30927,7 +30879,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -30975,7 +30927,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31023,7 +30975,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31071,7 +31023,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31119,7 +31071,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31167,7 +31119,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31215,7 +31167,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31263,7 +31215,7 @@
     }
    ],
    "firstSeen": "2026-11-30T13:43:22.695Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31311,7 +31263,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31359,7 +31311,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31407,7 +31359,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31455,7 +31407,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31503,7 +31455,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31551,7 +31503,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31599,7 +31551,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31647,7 +31599,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31695,7 +31647,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31743,7 +31695,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31791,7 +31743,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31839,7 +31791,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31887,7 +31839,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31935,7 +31887,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -31983,7 +31935,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32031,7 +31983,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32079,7 +32031,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32127,7 +32079,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32175,7 +32127,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32223,7 +32175,7 @@
     }
    ],
    "firstSeen": "2026-11-19T02:35:11.816Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32271,7 +32223,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32319,7 +32271,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32367,7 +32319,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32415,7 +32367,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32463,7 +32415,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32511,7 +32463,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32559,7 +32511,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32607,7 +32559,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32655,7 +32607,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32703,7 +32655,7 @@
     }
    ],
    "firstSeen": "2026-11-17T16:02:26.003Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32751,7 +32703,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32799,7 +32751,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32847,7 +32799,55 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
+   "active": true,
+   "isNew": false,
+   "score": 33
+  },
+  {
+   "id": "sdcity:p:PRJ-1169919",
+   "source": "sdCityPermits",
+   "sourceLabel": "City of SD permit",
+   "kind": "project",
+   "title": "Building Construction:4456/Bertha",
+   "address": "4454 Bertha Ct, San Diego, CA 92117",
+   "city": "San Diego",
+   "zip": "92117",
+   "apn": "3605111000",
+   "lat": 32.824661,
+   "lng": -117.201893,
+   "categories": [
+    "new_construction"
+   ],
+   "coastalExemption": false,
+   "units": null,
+   "stories": 1,
+   "sqft": null,
+   "projectId": "PRJ-1169919",
+   "projectType": "Building Construction",
+   "approvalId": "PMT-3454006",
+   "valuation": 82835,
+   "price": null,
+   "approvalType": "Combination Building Permit",
+   "status": "Opened",
+   "description": "For proposed construction of a new detached ADU from existing SFR with garage in the lot. RS-1-7.(SV, VHFSZ, BM). — CLAIREMONT MESA: Combination building permit for proposed construction of a new detached ADU from existing SFR with garage in the lot. RS-1-7.(SV, VHFSZ, BM).",
+   "permitHolder": null,
+   "issuedDate": null,
+   "createdDate": "2026-11-06",
+   "url": "https://opendsd.sandiego.gov/Web/Projects/Details/PRJ-1169919",
+   "approvalCount": 1,
+   "approvals": [
+    {
+     "id": "PMT-3454006",
+     "type": "Combination Building Permit",
+     "status": "Opened",
+     "issued": null,
+     "valuation": 82835,
+     "url": "https://opendsd.sandiego.gov/Web/Approvals/Details/PMT-3454006"
+    }
+   ],
+   "firstSeen": "2026-11-19T20:39:11.650Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32895,7 +32895,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32943,7 +32943,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -32991,7 +32991,7 @@
     }
    ],
    "firstSeen": "2026-11-05T23:39:23.425Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 33
@@ -33039,7 +33039,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33087,7 +33087,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33135,7 +33135,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33183,7 +33183,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33231,7 +33231,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33279,7 +33279,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33335,7 +33335,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33383,7 +33383,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33431,7 +33431,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33479,7 +33479,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33527,7 +33527,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33575,7 +33575,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33623,7 +33623,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33671,7 +33671,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33719,7 +33719,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33767,7 +33767,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33815,7 +33815,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33863,7 +33863,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33911,7 +33911,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -33959,7 +33959,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34007,7 +34007,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34055,7 +34055,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34103,7 +34103,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34151,7 +34151,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34199,7 +34199,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34247,7 +34247,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34295,7 +34295,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34343,7 +34343,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34391,7 +34391,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34439,7 +34439,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34487,7 +34487,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34535,7 +34535,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34583,7 +34583,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34631,7 +34631,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34679,7 +34679,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34727,7 +34727,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34783,7 +34783,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34831,7 +34831,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34879,7 +34879,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34927,7 +34927,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 32
@@ -34975,7 +34975,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35023,7 +35023,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35071,7 +35071,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35119,7 +35119,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35167,7 +35167,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35215,7 +35215,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35263,7 +35263,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35311,7 +35311,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35359,7 +35359,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35407,7 +35407,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35455,7 +35455,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35503,7 +35503,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35551,7 +35551,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35599,7 +35599,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35647,7 +35647,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35695,7 +35695,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35743,7 +35743,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35791,7 +35791,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35839,7 +35839,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35887,7 +35887,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35935,7 +35935,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -35983,7 +35983,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36031,7 +36031,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36079,7 +36079,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36127,7 +36127,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36175,7 +36175,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36223,7 +36223,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36271,7 +36271,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36319,7 +36319,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36367,7 +36367,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36415,7 +36415,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36463,7 +36463,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36511,7 +36511,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36559,7 +36559,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36607,7 +36607,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36655,7 +36655,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36703,7 +36703,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36751,7 +36751,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36799,7 +36799,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36847,7 +36847,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36895,7 +36895,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36943,7 +36943,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -36991,7 +36991,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -37039,7 +37039,7 @@
     }
    ],
    "firstSeen": "2026-11-12T00:45:43.828Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -37087,7 +37087,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
@@ -37135,7 +37135,7 @@
     }
    ],
    "firstSeen": "2026-11-05T08:16:05.342Z",
-   "lastSeen": "2026-12-05T18:01:38.188Z",
+   "lastSeen": "2026-12-06T07:36:56.782Z",
    "active": true,
    "isNew": false,
    "score": 28
