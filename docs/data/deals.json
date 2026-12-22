@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:04:28.869Z",
+ "generatedAt": "2026-12-22T02:41:00.401Z",
  "region": "San Diego County, CA",
  "categories": {
   "fix_flip": "Fix & Flip",
@@ -32,7 +32,7 @@
   "manual": {
    "label": "Manually added deals (data/manual-deals.json)",
    "enabled": true,
-   "lastSuccess": "2026-12-21T21:04:28.869Z",
+   "lastSuccess": "2026-12-22T02:41:00.401Z",
    "lastCount": 0,
    "lastError": null,
    "notes": [
@@ -5699,7 +5699,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 56
   },
   {
@@ -6042,7 +6042,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 55
   },
   {
@@ -8554,7 +8554,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 51
   },
   {
@@ -12474,7 +12474,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 47
   },
   {
@@ -12667,7 +12667,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 47
   },
   {
@@ -12820,7 +12820,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 47
   },
   {
@@ -14224,7 +14224,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 45
   },
   {
@@ -17541,7 +17541,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 43
   },
   {
@@ -17637,7 +17637,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 43
   },
   {
@@ -17781,7 +17781,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 42
   },
   {
@@ -18710,7 +18710,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 42
   },
   {
@@ -34450,7 +34450,7 @@
    "firstSeen": "2026-12-21T21:04:28.869Z",
    "lastSeen": "2026-12-21T21:04:28.869Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 33
   },
   {
