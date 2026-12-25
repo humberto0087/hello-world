@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:21:27.612Z",
+ "generatedAt": "2026-12-25T10:36:35.865Z",
  "region": "San Diego County, CA",
  "categories": {
   "fix_flip": "Fix & Flip",
@@ -32,7 +32,7 @@
   "manual": {
    "label": "Manually added deals (data/manual-deals.json)",
    "enabled": true,
-   "lastSuccess": "2026-12-25T01:21:27.612Z",
+   "lastSuccess": "2026-12-25T10:36:35.865Z",
    "lastCount": 0,
    "lastError": null,
    "notes": [
@@ -895,7 +895,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 71
   },
   {
@@ -3090,7 +3090,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 63
   },
   {
@@ -5617,7 +5617,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 55
   },
   {
@@ -8655,7 +8655,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 51
   },
   {
@@ -9103,7 +9103,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 50
   },
   {
@@ -18645,7 +18645,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 42
   },
   {
@@ -23522,7 +23522,7 @@
    "firstSeen": "2026-12-25T01:21:27.612Z",
    "lastSeen": "2026-12-25T01:21:27.612Z",
    "active": true,
-   "isNew": true,
+   "isNew": false,
    "score": 38
   },
   {
