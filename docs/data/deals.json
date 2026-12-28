@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:48:53.636Z",
+ "generatedAt": "2026-12-28T01:07:18.161Z",
  "region": "San Diego County, CA",
  "categories": {
   "fix_flip": "Fix & Flip",
@@ -32,7 +32,7 @@
   "manual": {
    "label": "Manually added deals (data/manual-deals.json)",
    "enabled": true,
-   "lastSuccess": "2026-12-27T19:48:53.636Z",
+   "lastSuccess": "2026-12-28T01:07:18.161Z",
    "lastCount": 0,
    "lastError": null,
    "notes": [
